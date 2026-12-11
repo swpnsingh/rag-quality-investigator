@@ -1,0 +1,32 @@
+[
+  {
+    "source_id": "dense-passage-retrieval",
+    "file": "dense-passage-retrieval.pdf",
+    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+    "authors": "Vladimir Karpukhin, Barlas Oguz, Sewon Min, Patrick Lewis, Ledell Wu, Sergey Edunov, Danqi Chen, Wen-tau Yih",
+    "year": 2020,
+    "url": "https://aclanthology.org/2020.emnlp-main.550/",
+    "pdf_url": "https://aclanthology.org/2020.emnlp-main.550.pdf",
+    "sha256": "2abfc7991519be2b8ce30215905516fdb593218b7bf59e50ece0d8a088a7c4d5",
+    "pages": 13,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_policy": "https://aclanthology.org/faq/copyright/",
+    "modified": false
+  },
+  {
+    "source_id": "lost-in-the-middle",
+    "file": "lost-in-the-middle.pdf",
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "authors": "Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang",
+    "year": 2024,
+    "url": "https://aclanthology.org/2024.tacl-1.9/",
+    "pdf_url": "https://aclanthology.org/2024.tacl-1.9.pdf",
+    "sha256": "f37f6fabe0fe0d8c73b67579cd115dbf14e282cfb7b7af655ae8109638402c9b",
+    "pages": 17,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_policy": "https://aclanthology.org/faq/copyright/",
+    "modified": false
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "description": "Small-set review targets; smoke fixtures remain exact and deterministic.",
+  "targets": {
+    "outcome_correct": 0.8,
+    "citation_validity": 1.0,
+    "expected_source_cited": 0.8,
+    "retrieval_recall": 0.8,
+    "escalation_appropriate": 0.8,
+    "answer_correct": 0.8
+  }
+}

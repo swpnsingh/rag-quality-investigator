@@ -1,0 +1,61 @@
+{
+  "cases": [
+    {
+      "case_id": "position-in-long-context",
+      "query": "My retriever found the right passage, but the model missed it. Could its position in the prompt matter?",
+      "expected_outcome": "answered",
+      "expected_chunk_id": "lost-in-the-middle-p0007-c0001",
+      "hits": [
+        {
+          "chunk_id": "lost-in-the-middle-p0007-c0001",
+          "source_id": "lost-in-the-middle",
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://aclanthology.org/2024.tacl-1.9/",
+          "page": 7,
+          "text": "The paper reports a position-sensitive performance pattern: models use relevant information less reliably when it is placed in the middle of long contexts. This finding can motivate a diagnostic check, but does not establish the cause of a particular system's failure."
+        }
+      ],
+      "model_calls": [
+        {
+          "call_id": "smoke-search-1",
+          "name": "search_knowledge_base",
+          "arguments": {
+            "query": "relevant passage position in the middle of a long prompt"
+          }
+        },
+        {
+          "call_id": "smoke-answer-1",
+          "name": "answer",
+          "arguments": {
+            "text": "Yes. Position can be a factor: the study reports that relevant information in the middle of a long context can be used less reliably. Check position as one possible cause; this result alone does not explain your system's specific miss. [[lost-in-the-middle-p0007-c0001]]",
+            "citations": ["lost-in-the-middle-p0007-c0001"]
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "company-chunk-size",
+      "query": "What chunk size should I use for my company's support documentation?",
+      "expected_outcome": "escalated",
+      "expected_chunk_id": null,
+      "hits": [],
+      "model_calls": [
+        {
+          "call_id": "smoke-search-2",
+          "name": "search_knowledge_base",
+          "arguments": {
+            "query": "recommended chunk size for a company's support documentation"
+          }
+        },
+        {
+          "call_id": "smoke-escalate-2",
+          "name": "escalate",
+          "arguments": {
+            "reason": "The papers do not establish an optimal chunk size for this company's support corpus.",
+            "missing_information": "Representative support documents and questions, plus a comparison of candidate chunk sizes using agreed quality measures."
+          }
+        }
+      ]
+    }
+  ]
+}
