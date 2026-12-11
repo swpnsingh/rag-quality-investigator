@@ -1,4 +1,4 @@
-# Capstone Design Document: RAG Quality Investigator
+# Design Document: RAG Quality Investigator
 
 ## 1. Problem Statement
 
